@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ABDELATIF\\Desktop\\Note\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D12F55F-7DD1-4F88-AAEA-C958E134E03D}|Note\\Note.csproj|C:\\Users\\ABDELATIF\\Desktop\\Note\\note\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D12F55F-7DD1-4F88-AAEA-C958E134E03D}|Note\\Note.csproj|solutionrelative:note\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D12F55F-7DD1-4F88-AAEA-C958E134E03D}|Note\\Note.csproj|C:\\Users\\ABDELATIF\\Desktop\\Note\\note\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D12F55F-7DD1-4F88-AAEA-C958E134E03D}|Note\\Note.csproj|solutionrelative:note\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D12F55F-7DD1-4F88-AAEA-C958E134E03D}|Note\\Note.csproj|c:\\users\\abdelatif\\desktop\\note\\note\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D12F55F-7DD1-4F88-AAEA-C958E134E03D}|Note\\Note.csproj|solutionrelative:note\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Note||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D12F55F-7DD1-4F88-AAEA-C958E134E03D}|Note\\Note.csproj|C:\\Users\\ABDELATIF\\Desktop\\Note\\note\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D12F55F-7DD1-4F88-AAEA-C958E134E03D}|Note\\Note.csproj|solutionrelative:note\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Note",
+              "DocumentMoniker": "C:\\Users\\ABDELATIF\\Desktop\\Note\\Note\\Note.csproj",
+              "RelativeDocumentMoniker": "Note\\Note.csproj",
+              "ToolTip": "C:\\Users\\ABDELATIF\\Desktop\\Note\\Note\\Note.csproj",
+              "RelativeToolTip": "Note\\Note.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-27T18:45:17.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ABDELATIF\\Desktop\\Note\\Note\\Form1.cs",
+              "RelativeDocumentMoniker": "Note\\Form1.cs",
+              "ToolTip": "C:\\Users\\ABDELATIF\\Desktop\\Note\\Note\\Form1.cs",
+              "RelativeToolTip": "Note\\Form1.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAADwv00AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T18:37:31.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\ABDELATIF\\Desktop\\Note\\Note\\Form2.cs",
+              "RelativeDocumentMoniker": "Note\\Form2.cs",
+              "ToolTip": "C:\\Users\\ABDELATIF\\Desktop\\Note\\Note\\Form2.cs",
+              "RelativeToolTip": "Note\\Form2.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwB8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T18:15:48.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ABDELATIF\\Desktop\\Note\\Note\\Form2.cs",
+              "RelativeDocumentMoniker": "Note\\Form2.cs",
+              "ToolTip": "C:\\Users\\ABDELATIF\\Desktop\\Note\\Note\\Form2.cs [Design]",
+              "RelativeToolTip": "Note\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T18:08:50.867Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ABDELATIF\\Desktop\\Note\\Note\\Form1.cs",
+              "RelativeDocumentMoniker": "Note\\Form1.cs",
+              "ToolTip": "C:\\Users\\ABDELATIF\\Desktop\\Note\\Note\\Form1.cs [Design]",
+              "RelativeToolTip": "Note\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T17:12:22.43Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
